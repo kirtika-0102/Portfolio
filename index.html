@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2 class="logo">Kirtika Mittal</h2>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section id="home" class="home">
+  <div class="home-content">
+    <div class="home-text">
+      <h1>Hi, I'm <span>Kirtika</span></h1>
+      <p>A Creative Web Designer & Developer</p>
+      <button onclick="scrollToSection('projects')" class="btn-glow">View My Work</button>
+    </div>
+    
+    <div class="home-photo">
+      <img src="me2.jpg" alt="Kirtika's Photo">
+    </div>
+  </div>
+</section>
+  
+  <section id="about" class="about reveal">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate <b>front-end developer</b> who loves blending creativity and logic
+      to craft smooth, aesthetic, and user-friendly web experiences.  
+      I specialize in HTML, CSS, and JavaScript — turning design ideas into interactive realities.
+    </p>
+  </section>
+  
+<section id="details" class="details reveal">
+  <h2>My Details</h2>
+  <div class="details-container">
+    <div class="details-card">
+      <h3>👤 Full Name</h3>
+      <p><b>Kirtika Mittal</b></p>
+    </div>
+    <div class="details-card">
+      <h3>📧 Email</h3>
+      <p><a href="mailto:kirtikamittal0201@gmail.com">kirtikamittal0201@gmail.com</a></p>
+    </div>
+    <div class="details-card">
+      <h3>📞 Contact</h3>
+      <p><a href="tel:+917078410260">+91 7078410260</a></p>
+    </div>
+    <div class="details-card">
+      <h3>📍 Address</h3>
+      <p>Meerut, Uttar Pradesh, India</p>
+    </div>
+    <div class="details-card">
+      <h3>🎓 Education</h3>
+      <p>B.Tech in Computer Science —ABES ENG COLLEGE AFFILIATED TO AKTU University (2024–2028)</p>
+    </div>
+    <div class="details-card">
+      <h3>💡 Skills</h3>
+      <p>PYTHON, HTML, CSS, JavaScript, C, C++, Web Design.</p>
+    </div>
+  </div>
+</section>
+  
+ <section id="projects" class="projects reveal">
+  <h2>My Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio showcasing my web projects and skills.</p>
+    </div>
+    <div class="project-card">
+      <h3>Animated Landing Page</h3>
+      <p>Interactive landing page with scroll effects and gradient animations.</p>
+    </div>
+    <div class="project-card">
+      <h3>Mini E-Commerce UI</h3>
+      <p>Clean front-end for an online store using only HTML, CSS, and JS.</p>
+    </div>
+  </div>
+</section>
+  
+  <section id="contact" class="contact reveal">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn-glow">Send Message</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+  
+<section id="social" class="social reveal">
+  <h2>Connect with Me</h2>
+  <div class="social-links">
+    <a href="https://github.com/kirtika-0102" target="_blank" title="GitHub">
+      <img src="github.png" alt="GitHub">
+    </a>
+    <a href="https://www.linkedin.com/in/kirtika-mittal-92b246329/" target="_blank" title="LinkedIn">
+      <img src="linkedin.webp" alt="LinkedIn">
+    </a>
+  </div>
+</section>
+  
+  <footer>
+    <p>© 2025 Kirtika Mittal | Designed with ❤️ using HTML, CSS & JS</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
